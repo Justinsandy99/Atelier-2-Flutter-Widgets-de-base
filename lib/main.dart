@@ -16,6 +16,18 @@ class MainApp extends StatelessWidget {
             children:[
               Text('Hello World!'),
               Text('Justin Sandy'),
+              Container(
+                margin: EdgeInsets.all(20),
+                padding: EdgeInsets.all(16),
+                decoration: BoxDecoration(
+                  color: Colors.blueAccent,
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: Text(
+                  'Life is Good',
+                  style: TextStyle(color: Colors.white, fontSize: 18),
+                )
+              )
             ]
           ),
         ),
